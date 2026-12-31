@@ -4,7 +4,6 @@
 
 🔗 **Live demo:** https://amitwakade100-lab.github.io/jobmatch-ai/
 
-![CI](https://github.com/amitwakade100-lab/jobmatch-ai/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 ## Why
